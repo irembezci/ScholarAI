@@ -31,6 +31,8 @@ Only search queries are sent to public academic APIs.
 
 # Architecture Overview
 
+
+```text
 Browser (scholarai.html)
         |
         |--- Academic Search APIs (metadata only)
@@ -43,6 +45,7 @@ Browser (scholarai.html)
                  - Writing assistant
                  - PDF analysis
                  - Summarization
+```
 
 There is:
 - No backend server
