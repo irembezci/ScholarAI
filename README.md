@@ -8,9 +8,7 @@ It allows you to:
 - Use a local LLM (via Ollama) for writing and summarization
 - Keep all AI processing on localhost
 
-No cloud AI.  
-No external model APIs.  
-No document uploads.
+No cloud AI. No external model APIs. No document uploads.
 
 
 # Why ScholarAI?
