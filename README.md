@@ -1,8 +1,6 @@
 # ScholarAI
 
-Local-first Academic Research Assistant powered by Ollama
-
-ScholarAI is a privacy-focused academic research tool that runs entirely on your own machine.
+Local-first Academic Research Assistant powered by Ollama. ScholarAI is a privacy-focused academic research tool that runs entirely on your own machine.
 
 It allows you to:
 - Search academic sources (OpenAlex, Semantic Scholar, arXiv, PubMed)
