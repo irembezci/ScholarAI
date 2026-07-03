@@ -14,7 +14,6 @@ No cloud AI.
 No external model APIs.  
 No document uploads.
 
----
 
 # Why ScholarAI?
 
@@ -27,7 +26,6 @@ Your documents, prompts, and PDF content never leave your machine.
 
 Only search queries are sent to public academic APIs.
 
----
 
 # Architecture Overview
 
@@ -55,7 +53,6 @@ There is:
 
 The app is a static HTML file served locally.
 
----
 
 # Features
 
@@ -67,7 +64,6 @@ The app is a static HTML file served locally.
 - Model selection by RAM
 - Localhost enforcement for AI security
 
----
 
 # Installation
 
@@ -83,7 +79,6 @@ https://ollama.com/download
 Verify:
 ollama --version
 
----
 
 ## 2. Download a Model
 
@@ -93,7 +88,6 @@ ollama pull qwen2.5:7b
 Recommended (16GB+ RAM):
 ollama pull gemma3:12b
 
----
 
 ## 3. Start Ollama (Securely)
 
@@ -105,7 +99,6 @@ OLLAMA_ORIGINS="*"
 Do NOT expose:
 ollama serve --host 0.0.0.0
 
----
 
 ## 4. Serve the App
 
@@ -116,7 +109,6 @@ python3 -m http.server 8080
 Open:
 http://localhost:8080/scholarai.html
 
----
 
 # Security Model
 
@@ -132,7 +124,6 @@ Remote model endpoints are rejected.
 
 This prevents accidental remote AI usage.
 
----
 
 ## External Data Flow
 
@@ -148,7 +139,6 @@ Never sent externally:
 - AI responses
 - Stored citations
 
----
 
 ## XSS & Rendering Safety
 
@@ -158,7 +148,6 @@ The application:
 - Avoids executing user-provided file names as code
 - Validates AI endpoint hostname
 
----
 
 # Threat Model
 
@@ -172,7 +161,6 @@ Out-of-scope threats:
 - Malicious PDFs intentionally analyzed
 - App hosted publicly without hardening
 
----
 
 # Privacy
 
@@ -184,7 +172,6 @@ No telemetry.
 No tracking.  
 No analytics.
 
----
 
 # Responsible Usage
 
@@ -196,7 +183,6 @@ No analytics.
 ScholarAI queries public academic APIs only.  
 It does not redistribute copyrighted content.
 
----
 
 # Supported Models
 
@@ -206,7 +192,6 @@ qwen2.5:7b     (~4.5 GB)  Recommended 8GB
 gemma3:12b     (~7.4 GB)  Recommended 16GB
 qwen2.5:14b    (~9 GB)
 
----
 
 # Contributing
 
@@ -219,22 +204,12 @@ Before contributing:
 
 Security-conscious contributions are welcome.
 
----
 
 # License
 
 MIT (or choose your preferred license)
 
----
 
 # Disclaimer
 
-ScholarAI is an academic research assistant.
-
-Users are responsible for complying with academic API terms of service.
-
-This tool does not bypass paywalls and does not provide copyrighted full-text access.
-
----
-
-ScholarAI — Local. Private. Secure.
+ScholarAI is an academic research assistant. Users are responsible for complying with academic API terms of service. This tool does not bypass paywalls and does not provide copyrighted full-text access.
